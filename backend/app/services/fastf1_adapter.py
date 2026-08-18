@@ -303,6 +303,7 @@ def create_monza_snapshot(
             else 999.0
         ),
     )
+    assert isinstance(our_car, OurCarState)
 
     car_ahead = row_to_car_state(
         ahead_row,
@@ -336,7 +337,7 @@ def create_monza_snapshot(
             fast_corners=7,
             overtaking_zone_ahead=True,
         ),
-        our_car=our_car, # type: ignore
+        our_car=our_car,
         car_ahead=car_ahead,
-        car_behind=car_behind,
+        car_behind=car_behind
     )
